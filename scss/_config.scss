@@ -5,6 +5,9 @@ $secondary-color: #d50032;
 $show-home-image: true;
 $home-image: url(../img/me_working.JPG);
 $background-opacity: 0.8;
+$font-pixel: 'PIXELIFY_SANS', sans-serif;
+$font-mexico: 'MEXCELLENT3D', sans-serif;
+$font-work: 'WORK_SANS', sans-serif;
 
 @function set-text-color($color) {
     @if (color.channel($color, "lightness", $space: hsl) > 40) {
@@ -69,5 +72,18 @@ $background-opacity: 0.8;
 
 @font-face {
     font-family: 'PIXELIFY_SANS';
-    src: url('../fonts/Pixelify_Sans/static/PixelifySans-Regular.ttf');
+    src: url('../fonts/Pixelify_Sans/static/PixelifySans-Regular.ttf') format("truetype");
+}
+
+@font-face {
+    font-family: 'WORK_SANS';
+    src: url(../fonts/Work_Sans/WorkSans-VariableFont_wght.ttf) format("truetype");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MEXCELLENT3D';
+    src: url(../fonts/mexcellent3d/mexcel3D.ttf) format("truetype");
+    font-display: swap;
 }
