@@ -1,6 +1,17 @@
 @font-face {
   font-family: "PIXELIFY_SANS";
-  src: url("../fonts/Pixelify_Sans/static/PixelifySans-Regular.ttf");
+  src: url("../fonts/Pixelify_Sans/static/PixelifySans-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "WORK_SANS";
+  src: url(../fonts/Work_Sans/WorkSans-VariableFont_wght.ttf) format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "MEXCELLENT3D";
+  src: url(../fonts/mexcellent3d/mexcel3D.ttf) format("truetype");
+  font-display: swap;
 }
 .menu-btn {
   position: absolute;
@@ -34,6 +45,7 @@
   position: fixed;
   top: 0;
   width: 100%;
+  font-family: "MEXCELLENT3D", sans-serif;
   visibility: hidden;
 }
 .menu.show {
@@ -194,7 +206,8 @@ body {
   color: #000;
   min-height: 100vh;
   margin: 0;
-  font-family: "PIXELIFY_SANS", sans-serif;
+  font-family: "WORK_SANS", sans-serif;
+  font-weight: 500;
   line-height: 1.5;
   width: 100%;
   overflow-x: hidden;
@@ -203,6 +216,7 @@ body {
 h1, h2, h3 {
   margin: 0;
   font-weight: 400;
+  font-family: "MEXCELLENT3D", sans-serif;
 }
 h1.lg-heading, h2.lg-heading, h3.lg-heading {
   color: #000;
@@ -212,6 +226,29 @@ h1.sm-heading, h2.sm-heading, h3.sm-heading {
   padding: 0.2rem 1rem;
   background: hsla(0, 0%, 102%, 0.5);
   color: #000;
+}
+
+h2:not(.lg-heading), h3 {
+  font-family: "WORK_SANS", sans-serif;
+  font-weight: 500;
+}
+
+h2:not(.lg-heading) .text-secondary, h3 .text-secondary, h3.text-secondary {
+  font-family: "MEXCELLENT3D", sans-serif;
+  font-size: 1.15em;
+}
+
+main#home .sm-heading {
+  font-weight: 600;
+}
+
+main#about > .sm-heading {
+  text-align: left;
+}
+
+.about-info .bio > h3 {
+  padding-left: 1rem;
+  text-align: left;
 }
 
 a {
@@ -266,6 +303,10 @@ main#portfolio h1, main#about h1, main#project-page h1 {
 .about-info .bio {
   grid-area: bio;
   font-size: 1.5rem;
+}
+.about-info .bio p {
+  padding-left: 1rem;
+  text-align: left;
 }
 .about-info .bio a {
   color: #000;
